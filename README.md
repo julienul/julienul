@@ -1,16 +1,61 @@
-## Hi there 👋
+# Julien Ulrich
 
-<!--
-**julienul/julienul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build products and run businesses across Europe and the US. My background combines telecom engineering, general management and hands-on product development. These days, I use AI coding tools to turn ideas and operating needs into working software.
 
-Here are some ideas to get you started:
+Founder of Itekube. Previously General Manager at Upoc and VirginMega, with telecom experience at Libon, Cegetel and France Telecom North America. Harvard Business School MBA and MSc in Telecommunications Engineering from Telecom SudParis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m building
+
+### Forva
+An AI-assisted nutrition and training app for people using GLP-1 medications, available on iOS and Android.
+
+I work on the product, onboarding, adaptive planning and data architecture using Next.js, Supabase, SQL and Claude Code. AI provides recommendations; conventional code handles calculations, structure and consistency.
+
+[Explore Forva](https://forva.health)
+
+### ScreenshotAI
+A tool that turns screenshots into organized information in Google Sheets. It extracts details, suggests a destination sheet and creates one at the user’s request, with results organized across sheets and tabs.
+
+[Explore ScreenshotAI](https://www.itekubus.com/screenshotai)
+
+## How I work
+
+I like fixing messy operating problems. I work directly with customers, understand the constraints and build something useful. My experience spans product decisions, commercial relationships, international operations and the practical work of getting things delivered.
+
+The source code for my current applications is private. This profile introduces the products and the work behind them.
+
+## Connect
+
+Based in Brooklyn, New York. Bilingual English/French, fluent German and working Spanish.
+
+[LinkedIn](https://www.linkedin.com/in/julienulrich/)# Julien Ulrich
+
+I build products and run businesses across Europe and the US. My background combines telecom engineering, general management and hands-on product development. These days, I use AI coding tools to turn ideas and operating needs into working software.
+
+Founder of Itekube. Previously General Manager at Upoc and VirginMega, with telecom experience at Libon, Cegetel and France Telecom North America. Harvard Business School MBA and MSc in Telecommunications Engineering from Telecom SudParis.
+
+## What I’m building
+
+### Forva
+An AI-assisted nutrition and training app for people using GLP-1 medications, available on iOS and Android.
+
+I work on the product, onboarding, adaptive planning and data architecture using Next.js, Supabase, SQL and Claude Code. AI provides recommendations; conventional code handles calculations, structure and consistency.
+
+[Explore Forva](https://forva.health)
+
+### ScreenshotAI
+A tool that turns screenshots into organized information in Google Sheets. It extracts details, suggests a destination sheet and creates one at the user’s request, with results organized across sheets and tabs.
+
+[Explore ScreenshotAI](https://www.itekubus.com/screenshotai)
+
+## How I work
+
+I like fixing messy operating problems. I work directly with customers, understand the constraints and build something useful. My experience spans product decisions, commercial relationships, international operations and the practical work of getting things delivered.
+
+The source code for my current applications is private. This profile introduces the products and the work behind them.
+
+## Connect
+
+Based in Brooklyn, New York. Bilingual English/French, fluent German and working Spanish.
+
+[LinkedIn](https://www.linkedin.com/in/julienulrich/)
