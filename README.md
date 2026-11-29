@@ -48,6 +48,13 @@ A tool that turns screenshots into organized information in Google Sheets. It ex
 
 [Explore ScreenshotAI](https://www.itekubus.com/screenshotai)
 
+### SquashVision
+A computer vision proof of concept for analyzing squash match video: players, shots, ball activity, speed, distance and tactical patterns.
+
+I annotated thousands of match frames and combined computer vision, mathematical analysis and my experience as a squash player to turn match footage into useful insights.
+
+[Explore SquashVision](https://github.com/julienul/SquashVision)
+
 ## How I work
 
 I like fixing messy operating problems. I work directly with customers, understand the constraints and build something useful. My experience spans product decisions, commercial relationships, international operations and the practical work of getting things delivered.
